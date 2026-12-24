@@ -1,0 +1,43 @@
+{{!
+    This file is part of Moodle - http://moodle.org/
+
+    Moodle is free software: you can redistribute it and/or modify
+    it under the terms of the GNU General Public License as published by
+    the Free Software Foundation, either version 3 of the License, or
+    (at your option) any later version.
+
+    Moodle is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU General Public License for more details.
+
+    You should have received a copy of the GNU General Public License
+    along with Moodle.  If not, see <http://www.gnu.org/licenses/>.
+}}
+{{!
+    @template tool_inspector/menu
+
+    Menu of the inspector.
+
+    Example context (json):
+    {
+        "tabs": [
+            {
+                "name": "One person",
+                "url": "#",
+                "active": true
+            }
+        ],
+        "intro": "Why can somebody not see it?"
+    }
+}}
+<nav class="tool_inspector-menu mb-3" aria-label="{{#str}}pluginname, tool_inspector{{/str}}">
+    <ul class="nav nav-tabs">
+        {{#tabs}}
+            <li class="nav-item">
+                <a class="nav-link{{#active}} active{{/active}}" href="{{url}}"{{#active}} aria-current="page"{{/active}}>{{name}}</a>
+            </li>
+        {{/tabs}}
+    </ul>
+</nav>
+<p class="text-body-secondary">{{intro}}</p>

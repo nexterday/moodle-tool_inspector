@@ -1,0 +1,83 @@
+.tool_inspector-fields {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+    gap: 1rem;
+}
+
+.tool_inspector-wide {
+    grid-column: 1 / -1;
+}
+
+.tool_inspector-field {
+    min-width: 0;
+}
+
+.tool_inspector-submit {
+    align-self: end;
+}
+
+.tool_inspector-steps li {
+    padding: 0.125rem 0;
+    overflow-wrap: anywhere;
+}
+
+.tool_inspector-steps .tool_inspector-level1 {
+    margin-inline-start: 1.5rem;
+}
+
+.tool_inspector-steps .tool_inspector-level2 {
+    margin-inline-start: 3rem;
+}
+
+.tool_inspector-steps .tool_inspector-level3 {
+    margin-inline-start: 4.5rem;
+}
+
+.tool_inspector-steps .tool_inspector-level4 {
+    margin-inline-start: 6rem;
+}
+
+.tool_inspector-result summary,
+.tool_inspector-class summary {
+    cursor: pointer;
+    min-height: 1.5rem;
+    overflow-wrap: anywhere;
+}
+
+.tool_inspector-result code,
+.tool_inspector-evidence code {
+    color: inherit;
+    overflow-wrap: anywhere;
+}
+
+.tool_inspector-texts {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+    gap: 1rem;
+}
+
+.tool_inspector-people {
+    columns: 14rem;
+}
+
+.tool_inspector-people a {
+    display: inline-block;
+    min-height: 1.5rem;
+}
+
+.tool_inspector-people li {
+    min-height: 1.75rem;
+}
+
+.tool_inspector-filter {
+    max-width: 24rem;
+}
+
+.tool_inspector-infos li {
+    padding: 0.25rem 0;
+}
+
+.tool_inspector-infos a {
+    display: inline-block;
+    min-height: 1.5rem;
+}

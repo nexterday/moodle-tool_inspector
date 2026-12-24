@@ -1,0 +1,16 @@
+# Changelog
+
+## 1.0.0
+First version.
+
+- One person: why a course, activity, grade, completion, block or email is missing, now or at another moment, with every
+  condition, permission and remaining way in
+- Whole class: checks everybody in a course for one activity and groups people by cause
+- Course health: order of sections, missing files and images, quiz questions, random questions, question banks,
+  gradebook, stale course cache
+- Permissions: follows any permission through roles, overrides and prohibitions
+- Site: background tasks, settings that block or hide something, values fixed in `config.php`, caches, damaged data
+- Web services: every condition for a call, in order
+- Messages: finds the language string behind a message and explains the frequent ones
+- Ready reply for the person concerned, report for a ticket and a link to the responsible setting
+- Hook with which other plugins add their own checks

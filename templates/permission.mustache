@@ -1,0 +1,48 @@
+{{!
+    This file is part of Moodle - http://moodle.org/
+
+    Moodle is free software: you can redistribute it and/or modify
+    it under the terms of the GNU General Public License as published by
+    the Free Software Foundation, either version 3 of the License, or
+    (at your option) any later version.
+
+    Moodle is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU General Public License for more details.
+
+    You should have received a copy of the GNU General Public License
+    along with Moodle.  If not, see <http://www.gnu.org/licenses/>.
+}}
+{{!
+    @template tool_inspector/permission
+
+    Path of a permission or gates of a web service.
+
+    Example context (json):
+    {
+        "verdict": {
+            "colour": "danger",
+            "icon": "fa-circle-xmark",
+            "title": "Sam cannot open Quiz",
+            "text": "Moodle gives the same answer."
+        },
+        "steps": [
+            {
+                "text": "Condition",
+                "level": 0,
+                "icon": "fa-xmark",
+                "colour": "danger",
+                "state": "No"
+            }
+        ],
+        "name": "mod/quiz:view",
+        "changeurl": "#"
+    }
+}}
+<section class="tool_inspector-result" aria-label="{{#str}}result, tool_inspector{{/str}}">
+    {{#verdict}}{{> tool_inspector/verdict}}{{/verdict}}
+    {{#name}}<p><code>{{name}}</code></p>{{/name}}
+    <div class="card mb-3"><div class="card-body">{{> tool_inspector/steps}}</div></div>
+    {{#changeurl}}<a class="btn btn-secondary btn-sm" href="{{changeurl}}">{{#str}}fix_permissions, tool_inspector{{/str}}</a>{{/changeurl}}
+</section>

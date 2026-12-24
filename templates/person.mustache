@@ -1,0 +1,156 @@
+{{!
+    This file is part of Moodle - http://moodle.org/
+
+    Moodle is free software: you can redistribute it and/or modify
+    it under the terms of the GNU General Public License as published by
+    the Free Software Foundation, either version 3 of the License, or
+    (at your option) any later version.
+
+    Moodle is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU General Public License for more details.
+
+    You should have received a copy of the GNU General Public License
+    along with Moodle.  If not, see <http://www.gnu.org/licenses/>.
+}}
+{{!
+    @template tool_inspector/person
+
+    Result about a person.
+
+    Example context (json):
+    {
+        "verdict": {
+            "colour": "danger",
+            "icon": "fa-circle-xmark",
+            "title": "Sam cannot open Quiz",
+            "text": "Moodle gives the same answer."
+        },
+        "causes": [
+            {
+                "key": "cm_hidden",
+                "text": "The activity is hidden.",
+                "icon": "fa-circle-xmark",
+                "colour": "danger",
+                "state": "In the way",
+                "certainty": "Confirmed",
+                "steps": [
+                    {
+                        "text": "Condition",
+                        "level": 0,
+                        "icon": "fa-xmark",
+                        "colour": "danger",
+                        "state": "No"
+                    }
+                ],
+                "hassteps": true,
+                "evidence": [
+                    {
+                        "label": "course_modules.visible",
+                        "value": "0"
+                    }
+                ],
+                "hasevidence": true,
+                "fixurl": "#",
+                "fixlabel": "Settings of the activity",
+                "askadmin": false,
+                "bug": "",
+                "bugurl": ""
+            }
+        ],
+        "hascauses": true,
+        "topics": [
+            {
+                "id": "tool_inspector-topic-grade",
+                "name": "Grades",
+                "summary": "No grade yet.",
+                "open": true,
+                "icon": "fa-circle-xmark",
+                "colour": "danger",
+                "state": "In the way",
+                "findings": [
+                    {
+                        "key": "cm_hidden",
+                        "text": "The activity is hidden.",
+                        "icon": "fa-circle-xmark",
+                        "colour": "danger",
+                        "state": "In the way",
+                        "certainty": "Confirmed",
+                        "steps": [
+                            {
+                                "text": "Condition",
+                                "level": 0,
+                                "icon": "fa-xmark",
+                                "colour": "danger",
+                                "state": "No"
+                            }
+                        ],
+                        "hassteps": true,
+                        "evidence": [
+                            {
+                                "label": "course_modules.visible",
+                                "value": "0"
+                            }
+                        ],
+                        "hasevidence": true,
+                        "fixurl": "#",
+                        "fixlabel": "Settings of the activity",
+                        "askadmin": false,
+                        "bug": "",
+                        "bugurl": ""
+                    }
+                ]
+            }
+        ],
+        "reply": "Hello Sam",
+        "technical": "[block] cm_hidden",
+        "checked": "Account, Enrolment",
+        "historyurl": "#"
+    }
+}}
+<section class="tool_inspector-result" aria-label="{{#str}}result, tool_inspector{{/str}}">
+    {{#verdict}}{{> tool_inspector/verdict}}{{/verdict}}
+    {{#hascauses}}
+        <h3 class="h5">{{#str}}why, tool_inspector{{/str}}</h3>
+        {{#causes}}{{> tool_inspector/finding}}{{/causes}}
+    {{/hascauses}}
+    <div class="tool_inspector-topics mb-4">
+        {{#topics}}
+            <details class="border rounded mb-2" id="{{id}}"{{#open}} open{{/open}}>
+                <summary class="p-3">
+                    <i class="fa {{icon}} text-{{colour}} me-1" aria-hidden="true"></i>
+                    <strong>{{name}}</strong>
+                    <span class="visually-hidden">{{state}}</span>
+                    <span class="text-body-secondary ms-1">{{summary}}</span>
+                </summary>
+                <div class="px-3 pb-1">
+                    {{#findings}}{{> tool_inspector/finding}}{{/findings}}
+                </div>
+            </details>
+        {{/topics}}
+    </div>
+    <div class="tool_inspector-texts mb-4">
+        <div class="card">
+            <div class="card-body">
+                <h3 class="h5"><label for="tool_inspector-reply">{{#str}}reply, tool_inspector{{/str}}</label></h3>
+                <textarea class="form-control mb-2" id="tool_inspector-reply" rows="8">{{reply}}</textarea>
+                <button class="btn btn-secondary btn-sm" type="button" data-action="copytoclipboard"
+                    data-clipboard-target="#tool_inspector-reply">{{#str}}copy, tool_inspector{{/str}}</button>
+            </div>
+        </div>
+        {{#technical}}
+            <div class="card">
+                <div class="card-body">
+                    <h3 class="h5"><label for="tool_inspector-technical">{{#str}}technical, tool_inspector{{/str}}</label></h3>
+                    <textarea class="form-control font-monospace small mb-2" id="tool_inspector-technical" rows="8"
+                        readonly>{{technical}}</textarea>
+                    <button class="btn btn-secondary btn-sm" type="button" data-action="copytoclipboard"
+                        data-clipboard-target="#tool_inspector-technical">{{#str}}copytechnical, tool_inspector{{/str}}</button>
+                </div>
+            </div>
+        {{/technical}}
+    </div>
+    {{#historyurl}}<p><a href="{{historyurl}}">{{#str}}history, tool_inspector{{/str}}</a></p>{{/historyurl}}
+    <p class="small text-body-secondary">{{#str}}checked, tool_inspector{{/str}} {{checked}}. {{#str}}notchecked, tool_inspector{{/str}}</p>
+</section>

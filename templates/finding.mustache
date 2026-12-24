@@ -1,0 +1,75 @@
+{{!
+    This file is part of Moodle - http://moodle.org/
+
+    Moodle is free software: you can redistribute it and/or modify
+    it under the terms of the GNU General Public License as published by
+    the Free Software Foundation, either version 3 of the License, or
+    (at your option) any later version.
+
+    Moodle is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU General Public License for more details.
+
+    You should have received a copy of the GNU General Public License
+    along with Moodle.  If not, see <http://www.gnu.org/licenses/>.
+}}
+{{!
+    @template tool_inspector/finding
+
+    One finding.
+
+    Example context (json):
+    {
+        "key": "cm_hidden",
+        "text": "The activity is hidden.",
+        "icon": "fa-circle-xmark",
+        "colour": "danger",
+        "state": "In the way",
+        "certainty": "Confirmed",
+        "steps": [
+            {
+                "text": "Condition",
+                "level": 0,
+                "icon": "fa-xmark",
+                "colour": "danger",
+                "state": "No"
+            }
+        ],
+        "hassteps": true,
+        "evidence": [
+            {
+                "label": "course_modules.visible",
+                "value": "0"
+            }
+        ],
+        "hasevidence": true,
+        "fixurl": "#",
+        "fixlabel": "Settings of the activity",
+        "askadmin": false,
+        "bug": "",
+        "bugurl": ""
+    }
+}}
+<div class="tool_inspector-finding card mb-3" data-finding="{{key}}">
+    <div class="card-body">
+        <p class="mb-2">
+            <i class="fa {{icon}} text-{{colour}} me-1" aria-hidden="true"></i>
+            <span class="visually-hidden">{{state}}:</span>
+            <strong>{{text}}</strong>
+            {{#certainty}}<span class="badge border text-body ms-1">{{certainty}}</span>{{/certainty}}
+        </p>
+        {{#hassteps}}{{> tool_inspector/steps}}{{/hassteps}}
+        {{#bug}}<p class="mb-2">{{bug}} <a href="{{bugurl}}" rel="noreferrer">{{#str}}bug_link, tool_inspector{{/str}}</a></p>{{/bug}}
+        {{#fixurl}}<a class="btn btn-secondary btn-sm" href="{{fixurl}}">{{fixlabel}}</a>{{/fixurl}}
+        {{#askadmin}}<p class="mb-0 text-body-secondary">{{#str}}askadmin, tool_inspector, {{fixlabel}}{{/str}}</p>{{/askadmin}}
+        {{#hasevidence}}
+            <details class="mt-2">
+                <summary>{{#str}}evidence, tool_inspector{{/str}}</summary>
+                <ul class="tool_inspector-evidence list-unstyled mb-0">
+                    {{#evidence}}<li><code>{{label}} = {{value}}</code></li>{{/evidence}}
+                </ul>
+            </details>
+        {{/hasevidence}}
+    </div>
+</div>

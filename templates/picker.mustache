@@ -1,0 +1,105 @@
+{{!
+    This file is part of Moodle - http://moodle.org/
+
+    Moodle is free software: you can redistribute it and/or modify
+    it under the terms of the GNU General Public License as published by
+    the Free Software Foundation, either version 3 of the License, or
+    (at your option) any later version.
+
+    Moodle is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU General Public License for more details.
+
+    You should have received a copy of the GNU General Public License
+    along with Moodle.  If not, see <http://www.gnu.org/licenses/>.
+}}
+{{!
+    @template tool_inspector/picker
+
+    Pickers for person, course and activity.
+
+    Example context (json):
+    {
+        "action": "#",
+        "courseid": 2,
+        "notice": "",
+        "hasstart": true,
+        "hasperson": true,
+        "person": {
+            "id": 3,
+            "name": "Sam Student"
+        },
+        "button": "Inspect"
+    }
+}}
+{{#notice}}<div class="alert alert-warning" role="alert">{{notice}}</div>{{/notice}}
+<form class="tool_inspector-picker card mb-4" method="get" action="{{action}}" data-courseid="{{courseid}}">
+    <div class="card-body tool_inspector-fields">
+        {{#hasstart}}
+            <div class="tool_inspector-field tool_inspector-wide">
+                <label class="form-label fw-bold" for="tool_inspector-start">{{#str}}start, tool_inspector{{/str}}</label>
+                <input class="form-control" type="text" id="tool_inspector-start" name="start" maxlength="1000" autocomplete="off"
+                    placeholder="{{#str}}start_placeholder, tool_inspector{{/str}}">
+            </div>
+        {{/hasstart}}
+        {{#hasperson}}
+            <div class="tool_inspector-field">
+                <label class="form-label fw-bold" for="tool_inspector-person">{{#str}}person, tool_inspector{{/str}}</label>
+                <select class="form-select" id="tool_inspector-person" name="user" data-tool-inspector-picker="person">
+                    <option value="" label="{{#str}}choosedots{{/str}}"></option>
+                    {{#person}}<option value="{{id}}" selected>{{name}}</option>{{/person}}
+                </select>
+            </div>
+        {{/hasperson}}
+        {{#hascourse}}
+            <div class="tool_inspector-field">
+                <label class="form-label fw-bold" for="tool_inspector-course">{{#str}}course, tool_inspector{{/str}}</label>
+                <select class="form-select" id="tool_inspector-course" name="course" data-tool-inspector-picker="course">
+                    <option value="" label="{{#str}}choosedots{{/str}}"></option>
+                    {{#course}}<option value="{{id}}" selected>{{name}}</option>{{/course}}
+                </select>
+            </div>
+        {{/hascourse}}
+        {{#hasactivity}}
+            <div class="tool_inspector-field">
+                <label class="form-label fw-bold" for="tool_inspector-activity">{{#str}}activity, tool_inspector{{/str}}</label>
+                <select class="form-select" id="tool_inspector-activity" name="cm" data-tool-inspector-picker="activity">
+                    <option value="" label="{{#str}}choosedots{{/str}}"></option>
+                    {{#activity}}<option value="{{id}}" selected>{{name}}</option>{{/activity}}
+                </select>
+            </div>
+        {{/hasactivity}}
+        {{#hascapability}}
+            <div class="tool_inspector-field">
+                <label class="form-label fw-bold" for="tool_inspector-capability">{{#str}}capability, tool_inspector{{/str}}</label>
+                <select class="form-select" id="tool_inspector-capability" name="capability" data-tool-inspector-picker="capability">
+                    <option value="" label="{{#str}}choosedots{{/str}}"></option>
+                    {{#capability}}<option value="{{id}}" selected>{{name}}</option>{{/capability}}
+                </select>
+            </div>
+        {{/hascapability}}
+        {{#hasservice}}
+            <div class="tool_inspector-field">
+                <label class="form-label fw-bold" for="tool_inspector-service">{{#str}}service, tool_inspector{{/str}}</label>
+                <select class="form-select" id="tool_inspector-service" name="service">
+                    {{#services}}<option value="{{id}}"{{#selected}} selected{{/selected}}>{{name}}</option>{{/services}}
+                </select>
+            </div>
+            <div class="tool_inspector-field">
+                <label class="form-label fw-bold" for="tool_inspector-function">{{#str}}function, tool_inspector{{/str}}</label>
+                <input class="form-control" type="text" id="tool_inspector-function" name="function" value="{{function}}"
+                    maxlength="200" autocomplete="off" placeholder="core_course_get_contents">
+            </div>
+        {{/hasservice}}
+        {{#haswhen}}
+            <div class="tool_inspector-field">
+                <label class="form-label fw-bold" for="tool_inspector-when">{{#str}}when, tool_inspector{{/str}}</label>
+                <input class="form-control" type="datetime-local" id="tool_inspector-when" name="when" value="{{when}}">
+            </div>
+        {{/haswhen}}
+        <div class="tool_inspector-field tool_inspector-submit">
+            <button class="btn btn-primary" type="submit">{{button}}</button>
+        </div>
+    </div>
+</form>
