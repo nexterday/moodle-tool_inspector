@@ -35,6 +35,20 @@ use tool_inspector\local\util\permission_explainer;
  */
 final class permission_explainer_test extends \advanced_testcase {
     /**
+     * Names are plain text, because the templates escape them.
+     */
+    public function test_names_are_plain_text(): void {
+        $this->resetAfterTest();
+        $generator = $this->getDataGenerator();
+        $course = $generator->create_course(['fullname' => 'Biology & Chemistry']);
+        $user = $generator->create_and_enrol($course, 'student');
+        $explained = permission_explainer::explain('mod/quiz:attempt', context_course::instance($course->id), (int)$user->id);
+        $texts = implode(' ', array_column($explained->steps, 'text'));
+        $this->assertStringContainsString('Biology & Chemistry', $texts);
+        $this->assertStringNotContainsString('&amp;', $texts);
+    }
+
+    /**
      * The explanation gives the same answer as Moodle for many random combinations of roles and overrides.
      */
     public function test_agrees_with_moodle(): void {

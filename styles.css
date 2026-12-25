@@ -67,6 +67,7 @@
 
 .tool_inspector-people li {
     min-height: 1.75rem;
+    break-inside: avoid;
 }
 
 .tool_inspector-filter {

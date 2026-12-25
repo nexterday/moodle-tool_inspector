@@ -47,7 +47,7 @@ if ($request->user && $info) {
     $a = (object)[
         'person' => fullname($request->user),
         'capability' => get_capability_string($capability),
-        'context' => $context->get_context_name(false),
+        'context' => $context->get_context_name(false, false, false),
     ];
     $colour = $explained->allowed ? 'success' : 'danger';
     $data = [

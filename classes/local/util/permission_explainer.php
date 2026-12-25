@@ -149,7 +149,7 @@ final class permission_explainer {
         array $definition,
         array $names
     ): ?int {
-        $where = implode(', ', array_map(fn(context $c) => $c->get_context_name(false), $contexts));
+        $where = implode(', ', array_map(fn(context $c) => $c->get_context_name(false, false, false), $contexts));
         $name = isset($names[$roleid]) ? $names[$roleid]->localname : (string)$roleid;
         $first = count($this->steps);
         $this->steps[] = ['ok' => null, 'text' => '', 'level' => 0];
@@ -168,7 +168,7 @@ final class permission_explainer {
             $key = 'p_' . ($words[$permission] ?? 'prevent') . ($counts ? '' : '_ignored');
             $this->steps[] = [
                 'ok' => $counts ? $permission === CAP_ALLOW : null,
-                'text' => get_string($key, 'tool_inspector', $parent->get_context_name(false)),
+                'text' => get_string($key, 'tool_inspector', $parent->get_context_name(false, false, false)),
                 'level' => 1,
             ];
         }
