@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.1
+2026-12-25
+
+- Permissions: names of courses and activities with "&" are shown correctly, not as "&amp;"
+- Whole class: the columns of names line up
+
 ## 1.0.0
 First version.
 
