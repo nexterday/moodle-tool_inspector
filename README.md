@@ -130,6 +130,16 @@ Larger sites and other servers will give other numbers.
 Inspector has no database tables and stores no results. It writes one entry to the Moodle log for each inspection, so
 administrators can see who looked at whom.
 
+## Quality
+
+| What | How much (version 1.0.1) |
+| --- | --- |
+| Unit tests | 81 tests with 2,504 checks, on Moodle 4.5 with MariaDB, 5.0 and 5.3 with PostgreSQL |
+| Browser tests | 8 scenarios with 125 steps in Chrome, on Moodle 4.5, 5.0 and 5.3 |
+| Trial on a running site | 288 answers for 24 people and 12 activities compared with Moodle, none wrong |
+
+Not tested: MySQL, and support requests of a real site. These numbers do not replace a trial on your own site. The [test plan](docs/TEST_PLAN.md) says how to repeat the tests.
+
 ## Documentation
 
 * [Guide for teachers](docs/teachers.md)

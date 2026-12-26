@@ -33,6 +33,8 @@ vendor/bin/phpunit --testsuite tool_inspector_testsuite
 vendor/bin/behat --config <behat.yml of the site> --tags @tool_inspector
 ```
 
+What to try by hand is in the [test plan](docs/TEST_PLAN.md). Every fixed bug adds or changes a case there.
+
 ## License
 
 Contributions are accepted under the GNU General Public License v3 or later, the license of this project.
