@@ -15,7 +15,7 @@ agreed first. Security problems are reported privately, see [SECURITY.md](SECURI
 3. Follow the [Moodle coding style](https://moodledev.io/general/development/policies/codingstyle). Add language strings to
    `lang/en/tool_inspector.php`, in alphabetical order.
 4. Add or update PHPUnit or Behat tests for the changed behaviour. A new cause needs a test that creates the fault and one
-   without the fault. See the [developer guide](docs/developers.md).
+   without the fault.
 5. Update `CHANGELOG.md`, and `UPGRADING.md` for changes to an API or the database.
 6. Open a pull request against `main`. Describe what it changes and how it was tested.
 

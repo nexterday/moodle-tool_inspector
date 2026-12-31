@@ -145,7 +145,6 @@ Not tested: MySQL, and support requests of a real site. These numbers do not rep
 * [Guide for teachers](docs/teachers.md)
 * [Guide for technical support](docs/support.md)
 * [Guide for administrators](docs/administrators.md)
-* [Guide for developers](docs/developers.md): let a plugin explain itself in Inspector
 * [Limits](docs/limitations.md)
 * [Changelog](CHANGELOG.md) and [upgrade notes](UPGRADING.md)
 
