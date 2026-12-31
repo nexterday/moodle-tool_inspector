@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 264" role="img" aria-labelledby="t">
+<title id="t">Three steps. A teacher checks all 120 people of a course for one quiz. 17 of them cannot open it: 14 are not in group B, and 3 have an enrolment that ended. The teacher puts the 14 into the group and checks again. Only the 3 remain.</title>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace">
+<rect x="2" y="16" width="284" height="242" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<rect x="16" y="4" width="191" height="24" fill="#ffffff"/>
+<text x="24" y="22" font-size="17" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">1 check the class</text>
+<rect x="20" y="46" width="248" height="130" rx="4" fill="none" stroke="#8c959f" stroke-width="2"/>
+<text x="34" y="68" font-size="14" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">quiz, 120 people</text>
+<path d="M32 79H256" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 6"/>
+<text x="34" y="110" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">checking ...</text>
+<rect x="34" y="122" width="220" height="14" fill="none" stroke="#8c959f" stroke-width="2"/><rect x="34" y="122" width="140" height="14" fill="#0f766e"/>
+<text x="20" y="208" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">Open Whole class, choose</text>
+<text x="20" y="231" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">the quiz and start.</text>
+<path d="M303 147l-12-9v18z" fill="#59636e"/>
+<rect x="308" y="16" width="284" height="242" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<rect x="322" y="4" width="191" height="24" fill="#ffffff"/>
+<text x="330" y="22" font-size="17" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">2 sorted by cause</text>
+<rect x="326" y="46" width="248" height="130" rx="4" fill="none" stroke="#8c959f" stroke-width="2"/>
+<text x="340" y="68" font-size="14" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">17 of 120 cannot open it</text>
+<path d="M338 79H562" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 6"/>
+<text x="340" y="100" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">not in group B</text>
+<text x="562" y="100" font-size="14" font-weight="700" fill="#b42318" text-anchor="end" xml:space="preserve">14</text>
+<rect x="340" y="107" width="150" height="9" fill="#b42318"/>
+<text x="340" y="138" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">enrolment ended</text>
+<text x="562" y="138" font-size="14" font-weight="700" fill="#b42318" text-anchor="end" xml:space="preserve">3</text>
+<rect x="340" y="145" width="32" height="9" fill="#b42318"/>
+<text x="326" y="208" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">One line for each cause,</text>
+<text x="326" y="231" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">with the names below.</text>
+<path d="M609 147l-12-9v18z" fill="#59636e"/>
+<rect x="614" y="16" width="284" height="242" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<rect x="628" y="4" width="140" height="24" fill="#ffffff"/>
+<text x="636" y="22" font-size="17" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">3 one repair</text>
+<rect x="632" y="46" width="248" height="130" rx="4" fill="none" stroke="#8c959f" stroke-width="2"/>
+<text x="646" y="68" font-size="14" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">3 of 120 cannot open it</text>
+<path d="M644 79H868" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 6"/>
+<text x="646" y="100" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">not in group B</text>
+<text x="868" y="100" font-size="14" font-weight="700" fill="#0f766e" text-anchor="end" xml:space="preserve">0</text>
+<rect x="646" y="107" width="3" height="9" fill="#0f766e"/>
+<text x="646" y="138" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">enrolment ended</text>
+<text x="868" y="138" font-size="14" font-weight="700" fill="#b42318" text-anchor="end" xml:space="preserve">3</text>
+<rect x="646" y="145" width="32" height="9" fill="#b42318"/>
+<text x="632" y="208" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">You add 14 to the group</text>
+<text x="632" y="231" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">and check again.</text>
+</g>
+</svg>

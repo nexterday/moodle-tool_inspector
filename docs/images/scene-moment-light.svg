@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 264" role="img" aria-labelledby="t">
+<title id="t">Three steps. Today two things keep Tom out of the quiz: it opens tomorrow at 9:00, and it is only for group B. The teacher chooses tomorrow at 9:00 as the moment. The date is then in order, but the group still blocks, and the teacher can repair it today.</title>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace">
+<rect x="2" y="16" width="284" height="242" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<rect x="16" y="4" width="88" height="24" fill="#ffffff"/>
+<text x="24" y="22" font-size="17" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">1 today</text>
+<rect x="20" y="46" width="248" height="130" rx="4" fill="none" stroke="#8c959f" stroke-width="2"/>
+<text x="34" y="68" font-size="14" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">Tom, now</text>
+<path d="M32 79H256" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 6"/>
+<path d="M34 98l5 6 9-12" fill="none" stroke="#0f766e" stroke-width="2.8"/>
+<text x="58" y="103" font-size="14" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">enrolled</text>
+<path d="M35 118l11 11m0-11l-11 11" fill="none" stroke="#b42318" stroke-width="2.8"/>
+<text x="58" y="129" font-size="14" font-weight="700" fill="#b42318" text-anchor="start" xml:space="preserve">opens tomorrow</text>
+<path d="M35 144l11 11m0-11l-11 11" fill="none" stroke="#b42318" stroke-width="2.8"/>
+<text x="58" y="155" font-size="14" font-weight="700" fill="#b42318" text-anchor="start" xml:space="preserve">only for group B</text>
+<text x="20" y="208" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">Two things are in the way.</text>
+<text x="20" y="231" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">One is only the date.</text>
+<path d="M303 147l-12-9v18z" fill="#59636e"/>
+<rect x="308" y="16" width="284" height="242" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<rect x="322" y="4" width="181" height="24" fill="#ffffff"/>
+<text x="330" y="22" font-size="17" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">2 another moment</text>
+<rect x="326" y="46" width="248" height="130" rx="4" fill="none" stroke="#8c959f" stroke-width="2"/>
+<text x="340" y="68" font-size="14" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">Moment</text>
+<path d="M338 79H562" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 6"/>
+<rect x="340" y="96" width="220" height="34" rx="4" fill="none" stroke="#0f766e" stroke-width="2.4"/>
+<text x="354" y="118" font-size="15" font-weight="700" fill="#0f766e" text-anchor="start" xml:space="preserve">tomorrow, 9:00</text>
+<text x="326" y="208" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">Enter the time at which</text>
+<text x="326" y="231" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">the quiz begins.</text>
+<path d="M609 147l-12-9v18z" fill="#59636e"/>
+<rect x="614" y="16" width="284" height="242" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<rect x="628" y="4" width="181" height="24" fill="#ffffff"/>
+<text x="636" y="22" font-size="17" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">3 tomorrow, 9:00</text>
+<rect x="632" y="46" width="248" height="130" rx="4" fill="none" stroke="#8c959f" stroke-width="2"/>
+<text x="646" y="68" font-size="14" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">Tom, tomorrow 9:00</text>
+<path d="M644 79H868" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 6"/>
+<path d="M646 98l5 6 9-12" fill="none" stroke="#0f766e" stroke-width="2.8"/>
+<text x="670" y="103" font-size="14" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">enrolled</text>
+<path d="M646 124l5 6 9-12" fill="none" stroke="#0f766e" stroke-width="2.8"/>
+<text x="670" y="129" font-size="14" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">dates</text>
+<path d="M647 144l11 11m0-11l-11 11" fill="none" stroke="#b42318" stroke-width="2.8"/>
+<text x="670" y="155" font-size="14" font-weight="700" fill="#b42318" text-anchor="start" xml:space="preserve">only for group B</text>
+<text x="632" y="208" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">The group would still stop</text>
+<text x="632" y="231" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">Tom. You repair it today.</text>
+</g>
+</svg>
