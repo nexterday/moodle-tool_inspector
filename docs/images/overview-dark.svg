@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 254" role="img" aria-labelledby="t">
+<title id="t">Anna cannot see the quiz. Without Inspector there are six places to look at: enrolment, roles, groups, section, dates and restrictions. Inspector shows one page: Anna is enrolled and may see it, the dates are fine, but the quiz is only for group B, and Anna is in group A.</title>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace">
+<rect x="2" y="16" width="436" height="232" fill="none" stroke="#6e7681" stroke-width="1.6"/>
+<rect x="16" y="4" width="212" height="24" fill="#0d1117"/>
+<text x="24" y="22" font-size="17" font-weight="700" fill="#e6edf3" text-anchor="start" xml:space="preserve">looking by yourself</text>
+<rect x="24" y="54" width="186" height="34" rx="4" fill="none" stroke="#6e7681" stroke-width="2"/>
+<text x="38" y="76" font-size="15" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">enrolment</text>
+<text x="188" y="76" font-size="16" font-weight="700" fill="#ff9b8f" text-anchor="start" xml:space="preserve">?</text>
+<rect x="224" y="54" width="186" height="34" rx="4" fill="none" stroke="#6e7681" stroke-width="2"/>
+<text x="238" y="76" font-size="15" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">roles</text>
+<text x="388" y="76" font-size="16" font-weight="700" fill="#ff9b8f" text-anchor="start" xml:space="preserve">?</text>
+<rect x="24" y="99" width="186" height="34" rx="4" fill="none" stroke="#6e7681" stroke-width="2"/>
+<text x="38" y="121" font-size="15" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">groups</text>
+<text x="188" y="121" font-size="16" font-weight="700" fill="#ff9b8f" text-anchor="start" xml:space="preserve">?</text>
+<rect x="224" y="99" width="186" height="34" rx="4" fill="none" stroke="#6e7681" stroke-width="2"/>
+<text x="238" y="121" font-size="15" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">section</text>
+<text x="388" y="121" font-size="16" font-weight="700" fill="#ff9b8f" text-anchor="start" xml:space="preserve">?</text>
+<rect x="24" y="144" width="186" height="34" rx="4" fill="none" stroke="#6e7681" stroke-width="2"/>
+<text x="38" y="166" font-size="15" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">dates</text>
+<text x="188" y="166" font-size="16" font-weight="700" fill="#ff9b8f" text-anchor="start" xml:space="preserve">?</text>
+<rect x="224" y="144" width="186" height="34" rx="4" fill="none" stroke="#6e7681" stroke-width="2"/>
+<text x="238" y="166" font-size="15" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">restrictions</text>
+<text x="388" y="166" font-size="16" font-weight="700" fill="#ff9b8f" text-anchor="start" xml:space="preserve">?</text>
+<text x="24" y="224" font-size="16" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">Each one is set on another page.</text>
+<rect x="462" y="16" width="436" height="232" fill="none" stroke="#5eead4" stroke-width="1.6"/>
+<rect x="476" y="4" width="160" height="24" fill="#0d1117"/>
+<text x="484" y="22" font-size="17" font-weight="700" fill="#5eead4" text-anchor="start" xml:space="preserve">with Inspector</text>
+<rect x="484" y="46" width="392" height="130" rx="4" fill="none" stroke="#6e7681" stroke-width="2"/>
+<text x="498" y="68" font-size="14" font-weight="700" fill="#e6edf3" text-anchor="start" xml:space="preserve">Anna cannot open the quiz</text>
+<path d="M496 79H864" fill="none" stroke="#6e7681" stroke-width="2" stroke-dasharray="2 6"/>
+<path d="M498 98l5 6 9-12" fill="none" stroke="#5eead4" stroke-width="2.8"/>
+<text x="522" y="103" font-size="14" font-weight="400" fill="#9198a1" text-anchor="start" xml:space="preserve">enrolled, may see it</text>
+<path d="M498 124l5 6 9-12" fill="none" stroke="#5eead4" stroke-width="2.8"/>
+<text x="522" y="129" font-size="14" font-weight="400" fill="#9198a1" text-anchor="start" xml:space="preserve">dates are fine</text>
+<path d="M499 144l11 11m0-11l-11 11" fill="none" stroke="#ff9b8f" stroke-width="2.8"/>
+<text x="522" y="155" font-size="14" font-weight="700" fill="#ff9b8f" text-anchor="start" xml:space="preserve">only for group B, Anna is in A</text>
+<text x="484" y="224" font-size="16" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">One page names the cause.</text>
+</g>
+</svg>

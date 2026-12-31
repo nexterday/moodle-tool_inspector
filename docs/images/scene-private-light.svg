@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 264" role="img" aria-labelledby="t">
+<title id="t">Three steps. A teacher inspects Mia, whose account is suspended. The teacher only learns that something about the account is in the way. The reply for Mia says that somebody is looking into it. An administrator sees that the account is suspended and opens it with a button.</title>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace">
+<rect x="2" y="16" width="284" height="242" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<rect x="16" y="4" width="191" height="24" fill="#ffffff"/>
+<text x="24" y="22" font-size="17" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">1 a teacher looks</text>
+<rect x="20" y="46" width="248" height="130" rx="4" fill="none" stroke="#8c959f" stroke-width="2"/>
+<text x="34" y="68" font-size="14" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">Mia, quiz</text>
+<path d="M32 79H256" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 6"/>
+<path d="M34 98l5 6 9-12" fill="none" stroke="#0f766e" stroke-width="2.8"/>
+<text x="58" y="103" font-size="14" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">dates</text>
+<path d="M35 118l11 11m0-11l-11 11" fill="none" stroke="#b42318" stroke-width="2.8"/>
+<text x="58" y="129" font-size="14" font-weight="700" fill="#b42318" text-anchor="start" xml:space="preserve">something about</text>
+<text x="58" y="155" font-size="14" font-weight="700" fill="#b42318" text-anchor="start" xml:space="preserve">the account</text>
+<text x="20" y="208" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">The teacher learns where</text>
+<text x="20" y="231" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">it is, but not what.</text>
+<path d="M303 147l-12-9v18z" fill="#59636e"/>
+<rect x="308" y="16" width="284" height="242" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<rect x="322" y="4" width="129" height="24" fill="#ffffff"/>
+<text x="330" y="22" font-size="17" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">2 the reply</text>
+<path d="M326 82h248v84h-206l-16 16v-16h-26z" fill="none" stroke="#0f766e" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="326" y="70" font-size="14" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">to Mia</text>
+<text x="340" y="108" font-size="14" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">Hello Mia,</text>
+<text x="340" y="130" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">your account has to be</text>
+<text x="340" y="152" font-size="14" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">changed. We look into it.</text>
+<text x="326" y="208" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">The text for Mia gives no</text>
+<text x="326" y="231" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">details either.</text>
+<path d="M609 147l-12-9v18z" fill="#59636e"/>
+<rect x="614" y="16" width="284" height="242" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<rect x="628" y="4" width="201" height="24" fill="#ffffff"/>
+<text x="636" y="22" font-size="17" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">3 an administrator</text>
+<rect x="632" y="46" width="248" height="130" rx="4" fill="none" stroke="#8c959f" stroke-width="2"/>
+<text x="646" y="68" font-size="14" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">Mia, quiz</text>
+<path d="M644 79H868" fill="none" stroke="#8c959f" stroke-width="2" stroke-dasharray="2 6"/>
+<path d="M646 98l5 6 9-12" fill="none" stroke="#0f766e" stroke-width="2.8"/>
+<text x="670" y="103" font-size="14" font-weight="400" fill="#59636e" text-anchor="start" xml:space="preserve">dates</text>
+<path d="M647 118l11 11m0-11l-11 11" fill="none" stroke="#b42318" stroke-width="2.8"/>
+<text x="670" y="129" font-size="14" font-weight="700" fill="#b42318" text-anchor="start" xml:space="preserve">account suspended</text>
+<text x="632" y="208" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">Sees the reason. A button</text>
+<text x="632" y="231" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">opens the account.</text>
+</g>
+</svg>
