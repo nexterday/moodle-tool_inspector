@@ -10,7 +10,7 @@ plain words and links to the page where it can be changed.
 
 It is made for teachers, support staff and administrators. It only reads: it never changes a setting, a grade or a membership.
 
-![Figure 1. Anna cannot see the quiz. Course, activity and permission are in order. The restriction blocks her, because the quiz is only for group B and she is in group A.](docs/images/figure-1.svg)
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/figure-1-dark.svg"><img src="docs/images/figure-1-light.svg" width="100%" alt="Figure 1. A tree of causes for the question why Anna cannot see the quiz. Course, activity and permission are in order. The restriction blocks her: the quiz is only for group B, and Anna is in group A. It can be changed in the quiz settings under Restrict access."></picture>
 
 *Figure 1. Inspector follows every possible cause until it reaches the one setting that decides. The case is an example.*
 

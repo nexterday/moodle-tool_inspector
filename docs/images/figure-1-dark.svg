@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-labelledby="t">
+<title id="t">A tree of causes for the question why Anna cannot see the quiz. Course, activity and permission are in order. The restriction blocks her: the quiz is only for group B, and Anna is in group A. It can be changed in the quiz settings under Restrict access.</title>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace">
+<text x="8" y="28" font-size="21" font-weight="700" fill="#e6edf3" text-anchor="start" xml:space="preserve">Anna cannot see the quiz</text>
+<path d="M18 44V286H48" fill="none" stroke="#6e7681" stroke-width="1.6"/>
+<path d="M18 76H48" fill="none" stroke="#6e7681" stroke-width="1.6"/>
+<text x="60" y="82" font-size="17" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">course</text>
+<path d="M134 77H232" fill="none" stroke="#6e7681" stroke-width="2" stroke-dasharray="2 6"/>
+<text x="246" y="82" font-size="17" font-weight="400" fill="#9198a1" text-anchor="start" xml:space="preserve">in order</text>
+<path d="M18 122H48" fill="none" stroke="#6e7681" stroke-width="1.6"/>
+<text x="60" y="128" font-size="17" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">activity</text>
+<path d="M154 123H232" fill="none" stroke="#6e7681" stroke-width="2" stroke-dasharray="2 6"/>
+<text x="246" y="128" font-size="17" font-weight="400" fill="#9198a1" text-anchor="start" xml:space="preserve">in order</text>
+<path d="M18 168H48" fill="none" stroke="#6e7681" stroke-width="1.6"/>
+<text x="60" y="174" font-size="17" font-weight="700" fill="#ff9b8f" text-anchor="start" xml:space="preserve">restriction</text>
+<path d="M185 169H232" fill="none" stroke="#6e7681" stroke-width="2" stroke-dasharray="2 6"/>
+<text x="246" y="174" font-size="17" font-weight="700" fill="#ff9b8f" text-anchor="start" xml:space="preserve">blocks her</text>
+<text x="60" y="292" font-size="17" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">permission</text>
+<path d="M175 287H232" fill="none" stroke="#6e7681" stroke-width="2" stroke-dasharray="2 6"/>
+<text x="246" y="292" font-size="17" font-weight="400" fill="#9198a1" text-anchor="start" xml:space="preserve">in order</text>
+<path d="M72 184V242H102M72 208H102" fill="none" stroke="#ff9b8f" stroke-width="1.6"/>
+<text x="114" y="214" font-size="17" font-weight="700" fill="#e6edf3" text-anchor="start" xml:space="preserve">only for group B, Anna is in group A</text>
+<text x="114" y="248" font-size="17" font-weight="400" fill="#9198a1" text-anchor="start" xml:space="preserve">change it in:</text>
+<text x="260" y="248" font-size="17" font-weight="700" fill="#5eead4" text-anchor="start" xml:space="preserve">quiz settings &gt; Restrict access</text>
+</g>
+</svg>
