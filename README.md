@@ -2,158 +2,75 @@
 
 # Inspector
 
-**Why can't they see it?**
+Explains why a person can or cannot see something in Moodle.
 
-[![Moodle Plugin CI](https://github.com/nexterday/moodle-tool_inspector/actions/workflows/ci.yml/badge.svg)](https://github.com/nexterday/moodle-tool_inspector/actions/workflows/ci.yml)
-[![Latest release](https://img.shields.io/github/v/release/nexterday/moodle-tool_inspector)](https://github.com/nexterday/moodle-tool_inspector/releases)
-[![Moodle 4.5 to 5.3](https://img.shields.io/badge/Moodle-4.5%20to%205.3-f98012)](version.php)
-[![License: GPL v3 or later](https://img.shields.io/badge/license-GPL%20v3%20or%20later-blue)](LICENSE)
+"I cannot see the quiz" is a common message before an exam. The cause can be a date, a group, a hidden section, an ended enrolment
+or a missing permission, and each is set on another page. Inspector checks them all for one person. It names the cause in
+plain words and links to the page where it can be changed.
 
-Inspector is an administration tool for Moodle. It explains why a person can or cannot see a course, an activity or a grade,
-names the permission, date, group or setting that decides, and links to the page where it can be changed.
+It is made for teachers, support staff and administrators. It only reads: it never changes a setting, a grade or a membership.
 
-It works with fixed rules on the data of the site. It uses no AI and no outside service, and it never changes a setting, a
-grade or a membership.
+![Figure 1. Anna cannot see the quiz. Course, activity and permission are in order. The restriction blocks her, because the quiz is only for group B and she is in group A.](docs/images/figure-1.svg)
 
-![Result for one person: the quiz is blocked by a group restriction and an opening date](docs/images/person.png)
+*Figure 1. Inspector follows every possible cause until it reaches the one setting that decides. The case is an example.*
 
-## What it answers
+## Use
 
-| Page | Question | For |
-|---|---|---|
-| **One person** | Why can this person (not) open or use this? Why is the grade, tick, block or email missing? Why do they still see the old course? | Teachers, support |
-| **Whole class** | Who cannot open this activity, grouped by cause? | Teachers, support |
-| **Course health** | What is broken: images, files, quiz questions, question banks, gradebook, section order, cache? | Teachers, support |
-| **Permissions** | Which role, in which place, allows or forbids this? | Teachers, administrators |
-| **Site** | Which settings, background tasks, caches or damaged data affect everybody? | Administrators |
-| **Web services** | At which condition does a call fail? | Administrators |
-| **Messages** | What does this error message mean, and which plugin does it belong to? | Administrators |
+| Page | Question |
+|:--|:--|
+| One person | Why can this person not open this? |
+| Whole class | Who cannot open this activity, and why? |
+| Course health | What is broken in this course? |
+| Permissions | Which role allows or forbids this? |
+| Site | Which setting or task affects everybody? |
+| Web services | Why does a call from another system fail? |
+| Messages | What does this error message mean? |
 
-Each result for a person comes with a **ready reply** in plain words and a **report for a ticket**.
+Teachers use the first four pages, for their own courses. The others are for administrators.
 
-<details>
-<summary>More screenshots</summary>
+A result for one person also has a short reply to send to the student, and a report for a support ticket.
 
-**Whole class:** 5,002 people, grouped by cause
+## Method
 
-![Whole class](docs/images/class.png)
+Inspector works with fixed rules on the data of the site. It uses no AI and no outside service.
 
-**Course health**
+It compares its result with Moodle's own answer and says [how sure it is](docs/reference.md#how-sure-is-an-answer). If Moodle refuses
+access and no cause was found, it says that too. Teachers see only what Moodle lets them see: hidden grades and other groups stay hidden.
 
-![Course health](docs/images/health.png)
+## Limits
 
-**Permissions**
+Inspector cannot see the browser, the network, the mail provider or an outside login system. It shows the state of now; past changes
+are visible only while the log has them. Five of the 37 known problems behind its rules are not covered by a test. The
+[limits](docs/limitations.md) name them all.
 
-![Permissions](docs/images/permission.png)
+## Evidence
 
-**Dark mode**
+Version 1.0.1 passes 81 unit tests and 8 browser scenarios on Moodle 4.5, 5.0 and 5.3. On a running site, 288 answers for 24 people and
+12 activities were compared with Moodle, and none was wrong.
 
-![Dark mode](docs/images/person-dark.png)
+On a test site with 300,000 accounts, one person was explained in under 0.2 seconds. A class of 5,002 people took about 55
+seconds.[^1]
 
-</details>
+Not tested: MySQL, and support requests of a real site. The [test plan](docs/TEST_PLAN.md) says how to repeat the tests.
 
-## How sure is an answer?
+## Operation
 
-| Mark | Meaning |
-|---|---|
-| **Confirmed** | The stored data or Moodle's own check proves it. The stored values can be shown. |
-| **Likely** | The data fits, but Moodle's own answer does not confirm it. |
-| **Reported by a plugin** | Another plugin gave this reason. |
-| **Hint** | No cause, only something worth looking at. |
-
-Inspector compares its result with Moodle's own answer. If Moodle refuses access and no cause was found, it says so. If a check
-fails, it says that this area was not checked. Every result lists what was checked.
-
-## Coverage
-
-The checks were designed around 37 known problems from the Moodle tracker, the source code, documentation and support forums.
-For each case marked as tested, an automated test creates the fault and expects the right explanation. For emails that were sent
-but never arrived, that is only a hint: the reason lies outside of Moodle.
-
-| Area | Known cases | Tested |
-|---|---|---|
-| Access | 9 | 7 |
-| Grades | 7 | 7 |
-| Completion | 3 | 3 |
-| Questions | 7 | 6 |
-| Site and data | 8 | 6 |
-| Emails | 2 | 2 |
-| Web services | 1 | 1 |
-| **Total** | **37** | **32** |
-
-The cases were picked because they are frequent or strange. The numbers are **not** a success rate for support requests. The five
-other cases, and everything else Inspector cannot see, are listed under [limits](docs/limitations.md).
-
-## Requirements
-
-* Moodle 4.5 to 5.3
-* PHP 8.1 or later, as required by the Moodle version
-* PostgreSQL, MariaDB or MySQL. The tests run on PostgreSQL and MariaDB.
-
-## Installation
-
-1. Download `tool_inspector-v<version>.zip` from the [releases](https://github.com/nexterday/moodle-tool_inspector/releases). The
-   file next to it with the ending `.sha256` holds the checksum.
-2. Upload the ZIP under *Site administration > Plugins > Install plugins*, or unpack it to `admin/tool/inspector`
-   (Moodle 5.1 and later: `public/admin/tool/inspector`) and open *Site administration > Notifications*.
-
-There is nothing to configure. Inspector appears under *Site administration > Reports > Inspector*, in the menu of courses and
+Install a [release](https://github.com/nexterday/moodle-tool_inspector/releases) under *Site administration > Plugins > Install
+plugins*. There is nothing to configure. Inspector appears under *Site administration > Reports*, in the menu of courses and
 activities, and in profiles.
 
-## Permissions
+It stores no results. Each inspection leaves one entry in the Moodle log, so administrators can see who looked at whom.
 
-| Capability | Default roles | Allows |
-|---|---|---|
-| `tool/inspector:inspect` | Teacher, manager | People and content of an own course |
-| `tool/inspector:viewevidence` | Manager | Stored values behind a finding |
-| `tool/inspector:inspectsite` | Manager | Everybody, the site, web services, messages |
+Guides: [teachers](docs/teachers.md), [support](docs/support.md), [administrators](docs/administrators.md),
+[reference with screenshots](docs/reference.md). See also [changes](CHANGELOG.md), [upgrading](UPGRADING.md), [help](SUPPORT.md),
+[contributing](CONTRIBUTING.md) and the [security policy](SECURITY.md).
 
-Inspector also respects Moodle's own rules for the person looking: separate groups, hidden grades, anonymous marking, hidden
-activities and logs. Teachers learn that something about an account is in the way, but not what.
+[^1]: Moodle 5.3 with PostgreSQL on one laptop. Other servers will give other numbers.
 
-## Large sites
+## Colophon
 
-People, courses and activities are found by typing or by pasting a link. Whole classes are checked in small steps in the browser.
+| Checks on `main` | Current release | Moodle | Licence |
+|:--|:--|:--|:--|
+| [![Result of the latest checks](https://img.shields.io/github/actions/workflow/status/nexterday/moodle-tool_inspector/ci.yml?branch=main&style=flat-square&label=&color=57534c)](https://github.com/nexterday/moodle-tool_inspector/actions/workflows/ci.yml) | [![Latest release](https://img.shields.io/github/v/release/nexterday/moodle-tool_inspector?include_prereleases&style=flat-square&label=&color=57534c)](https://github.com/nexterday/moodle-tool_inspector/releases) | 4.5 to 5.3 | [GNU GPL v3 or later](LICENSE) |
 
-Measured on a test site with 300,000 accounts and 1,000,000 log entries, Moodle 5.3 and PostgreSQL on one laptop:
-
-| Task | Time |
-|---|---|
-| Find a person | under 0.3 seconds |
-| Explain one person and activity | under 0.2 seconds |
-| Check 5,002 people for one activity | about 55 seconds |
-
-Larger sites and other servers will give other numbers.
-
-## Privacy
-
-Inspector has no database tables and stores no results. It writes one entry to the Moodle log for each inspection, so
-administrators can see who looked at whom.
-
-## Quality
-
-| What | How much (version 1.0.1) |
-| --- | --- |
-| Unit tests | 81 tests with 2,504 checks, on Moodle 4.5 with MariaDB, 5.0 and 5.3 with PostgreSQL |
-| Browser tests | 8 scenarios with 125 steps in Chrome, on Moodle 4.5, 5.0 and 5.3 |
-| Trial on a running site | 288 answers for 24 people and 12 activities compared with Moodle, none wrong |
-
-Not tested: MySQL, and support requests of a real site. These numbers do not replace a trial on your own site. The [test plan](docs/TEST_PLAN.md) says how to repeat the tests.
-
-## Documentation
-
-* [Guide for teachers](docs/teachers.md)
-* [Guide for technical support](docs/support.md)
-* [Guide for administrators](docs/administrators.md)
-* [Limits](docs/limitations.md)
-* [Changelog](CHANGELOG.md) and [upgrade notes](UPGRADING.md)
-
-## Help and contributions
-
-See [SUPPORT.md](SUPPORT.md), [CONTRIBUTING.md](CONTRIBUTING.md) and, for security problems, [SECURITY.md](SECURITY.md).
-
-## License
-
-GNU General Public License v3 or later, see [LICENSE](LICENSE). Copyright 2026 [Nexterday](https://github.com/Nexterday).
-
-Use at your own risk.
+Copyright 2026 [Nexterday](https://github.com/nexterday). Provided without warranty. Use at your own risk.
