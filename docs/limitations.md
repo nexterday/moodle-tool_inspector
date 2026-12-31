@@ -7,8 +7,8 @@ Inspector reads the data of Moodle. It cannot see:
 * the browser, its extensions, the network and firewalls
 * the mail provider and the spam folder. It can say whether Moodle would send an email, not whether it arrived
 * outside login systems and student administration systems. It sees only whether the synchronisation runs
-* what a theme or another plugin hides without giving a reason. Plugins can add their reasons, see the
-  [guide for developers](developers.md)
+* what a theme or another plugin hides without giving a reason. Plugins can add their reasons, with the hook
+  `\tool_inspector\hook\collect_checks`
 
 ## Past events
 
