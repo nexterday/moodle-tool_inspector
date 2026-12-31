@@ -71,7 +71,7 @@ Each known cause has a test that creates the fault, and one without the fault.
 |---|---|---|
 | 1.0.1 | 24 people with 12 activities each, compared with Moodle's own answer, 5.3 with PostgreSQL | 288 answers, none wrong, 2.3 seconds |
 
-Measurements on a large site are in the [README](../README.md#large-sites).
+Measurements on a large site are in the [reference](reference.md#large-sites).
 
 ## Tracing a problem
 

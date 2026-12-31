@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" role="img" aria-labelledby="t">
+<title id="t">Fault tree. Anna cannot see the quiz. Course, activity and permission are in order. The restriction blocks her: the quiz is only for group B and Anna is in group A.</title>
+<defs><pattern id="h" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V5" stroke="#1d1b18" stroke-width="1"/></pattern></defs>
+<rect width="900" height="420" fill="#fbf9f3"/>
+<g font-family="Georgia,'Times New Roman',serif" fill="#1d1b18">
+<rect x="290" y="24" width="320" height="54" fill="#fbf9f3" stroke="#1d1b18" stroke-width="2"/>
+<text x="450" y="58" font-size="23" text-anchor="middle">Anna cannot see the quiz</text>
+<path d="M450 78V96" fill="none" stroke="#1d1b18" stroke-width="1.4"/>
+<path d="M424 130Q450 116 476 130Q474 106 450 96Q426 106 424 130z" fill="#fbf9f3" stroke="#1d1b18" stroke-width="1.4"/>
+<text x="490" y="122" font-size="19" font-style="italic">or</text>
+<path d="M450 123V146M118 172V146H781V172M339 146V172" fill="none" stroke="#1d1b18" stroke-width="1.4"/>
+<path d="M450 123V146H560V172" fill="none" stroke="#a3241c" stroke-width="2.4"/>
+<rect x="32" y="172" width="172" height="52" fill="#fbf9f3" stroke="#1d1b18" stroke-width="1.4"/>
+<text x="118" y="206" font-size="22" text-anchor="middle">Course</text>
+<text x="118" y="254" font-size="19" font-style="italic" text-anchor="middle">in order</text>
+<rect x="253" y="172" width="172" height="52" fill="#fbf9f3" stroke="#1d1b18" stroke-width="1.4"/>
+<text x="339" y="206" font-size="22" text-anchor="middle">Activity</text>
+<text x="339" y="254" font-size="19" font-style="italic" text-anchor="middle">in order</text>
+<rect x="474" y="172" width="172" height="52" fill="#fbf9f3" stroke="#a3241c" stroke-width="2.4"/>
+<text x="560" y="206" font-size="22" text-anchor="middle">Restriction</text>
+<text x="576" y="254" font-size="19" font-style="italic" fill="#a3241c">blocks</text>
+<rect x="695" y="172" width="172" height="52" fill="#fbf9f3" stroke="#1d1b18" stroke-width="1.4"/>
+<text x="781" y="206" font-size="22" text-anchor="middle">Permission</text>
+<text x="781" y="254" font-size="19" font-style="italic" text-anchor="middle">in order</text>
+<path d="M560 224V293" fill="none" stroke="#a3241c" stroke-width="2.4"/>
+<path d="M555 290L560 300L565 290z" fill="#a3241c"/>
+<rect x="290" y="300" width="540" height="88" fill="#fbf9f3" stroke="#a3241c" stroke-width="2.4"/>
+<text x="560" y="336" font-size="23" text-anchor="middle">Only for group B. Anna is in group A.</text>
+<text x="560" y="368" font-size="19" font-style="italic" text-anchor="middle">Change it: quiz settings, Restrict access</text>
+<text x="32" y="336" font-size="20" font-style="italic">the cause,</text>
+<text x="32" y="362" font-size="20" font-style="italic">and where to change it</text>
+</g>
+</svg>
