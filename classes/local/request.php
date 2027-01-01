@@ -157,7 +157,7 @@ final class request {
         }
         if ($this->course) {
             require_capability(viewer::INSPECT, $this->context);
-        } else if (!(new finder($this->viewer))->courses('')) {
+        } else if (!(new finder($this->viewer))->has_course()) {
             require_capability(viewer::SITE, $system);
         }
     }

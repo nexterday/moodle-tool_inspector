@@ -75,8 +75,8 @@ are visible only while the log has them. Five of the 37 known problems behind it
 
 ## Evidence
 
-Version 1.0.1 passes 81 unit tests and 8 browser scenarios on Moodle 4.5, 5.0 and 5.3. On a running site, 288 answers for 24 people and
-12 activities were compared with Moodle, and none was wrong.
+Version 1.0.2 passes 82 unit tests and 8 browser scenarios on Moodle 4.5 and 5.3; the version before it passed on 5.0 too. On a
+running site, 288 answers of 1.0.1 for 24 people and 12 activities were compared with Moodle, and none was wrong.
 
 On a test site with 300,000 accounts, one person was explained in under 0.2 seconds. A class of 5,002 people took about 55
 seconds.[^1]
