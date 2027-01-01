@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.2
+2027-01-01
+
+- The search for courses tells people who may not inspect any course that they have no permission. They got an empty list before,
+  which looked like a fault. They saw nothing of others.
+
 ## 1.0.1
 2026-12-25
 

@@ -222,6 +222,15 @@ final class finder {
     }
 
     /**
+     * Whether the current user may inspect the whole site or at least one of the own courses.
+     *
+     * @return bool
+     */
+    public function has_course(): bool {
+        return $this->viewer->site || $this->courses('') !== [];
+    }
+
+    /**
      * Searches courses.
      *
      * @param string $query name, short name, ID number or address

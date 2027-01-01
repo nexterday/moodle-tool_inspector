@@ -219,12 +219,62 @@ final class viewer_test extends \advanced_testcase {
         $this->assertTrue($search('nonsense', 'a', $id)['error']);
         $this->setUser($this->student);
         $this->assertTrue($search('person', 'a', $id)['error']);
-        $this->assertSame([], $search('course', '')['data']);
+        $this->assertSame('nopermissions', $search('course', '')['exception']->errorcode);
         $this->setAdminUser();
         $this->assertCount(1, $search('course', 'Unrelated')['data']);
         $link = $CFG->wwwroot . '/mod/page/view.php?id=' . $page->cmid;
         $this->assertSame((string)$id, $search('course', $link)['data'][0]['id']);
         $this->assertSame((string)$page->cmid, $search('activity', $link, $id)['data'][0]['id']);
+    }
+
+    /**
+     * The search for courses refuses people who may inspect nothing. An empty list would look like a fault.
+     */
+    public function test_search_courses_refused(): void {
+        global $DB;
+        $this->make_course();
+        $generator = $this->getDataGenerator();
+        // A failed call takes back the transaction that PHPUnit has opened.
+        $this->preventResetByRollback();
+        $search = function (string $query): array {
+            $_POST['sesskey'] = sesskey();
+            return external_api::call_external_function('tool_inspector_search', ['kind' => 'course', 'query' => $query]);
+        };
+        $suspended = $generator->create_and_enrol(
+            $this->course,
+            'editingteacher',
+            null,
+            'manual',
+            0,
+            0,
+            ENROL_USER_SUSPENDED
+        );
+        $people = [
+            'student' => $this->student,
+            'suspended teacher' => $suspended,
+            'no course' => $generator->create_user(),
+            'guest' => guest_user(),
+        ];
+        foreach ($people as $name => $person) {
+            $this->setUser($person);
+            foreach (['', 'nothing has this name'] as $query) {
+                $result = $search($query);
+                $this->assertTrue($result['error'], $name);
+                $this->assertSame('nopermissions', $result['exception']->errorcode, $name);
+            }
+        }
+
+        // The right in one course is enough, and a search without a result stays an empty list.
+        $teacher = $generator->create_and_enrol($this->course, 'editingteacher');
+        $generator->enrol_user($teacher->id, $generator->create_course()->id, 'student');
+        $manager = $generator->create_user();
+        role_assign($DB->get_field('role', 'id', ['shortname' => 'manager']), $manager->id, \context_system::instance());
+        foreach ([$teacher, $manager] as $person) {
+            $this->setUser($person);
+            $this->assertFalse($search('')['error']);
+            $this->assertNotEmpty($search('')['data']);
+            $this->assertSame([], $search('nothing has this name')['data']);
+        }
     }
 
     /**

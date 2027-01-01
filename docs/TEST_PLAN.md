@@ -57,6 +57,9 @@ Each known cause has a test that creates the fault, and one without the fault.
 - [ ] TP-32 The assignment with anonymous marking: no way to connect a name with a submission.
 - [ ] TP-33 A teacher changes the number of the course in the address to a foreign course. No access.
 - [ ] TP-34 The log of Moodle has one entry for each inspection.
+- [ ] TP-35 Call the web service `tool_inspector_search` with `kind=course` and an empty `query` as a student, as a guest and as
+  somebody without a course: "nopermissions", not an empty list. As the teacher it returns "Biology"; with the query "zzz" the list
+  is empty without an error. Automatic: `viewer_test`.
 
 ## Real test
 

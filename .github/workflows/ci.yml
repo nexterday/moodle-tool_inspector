@@ -6,6 +6,11 @@ on:
   pull_request:
     types: [opened, synchronize, reopened]
   workflow_dispatch:
+    inputs:
+      all_versions:
+        description: Test every supported Moodle version, also while the repository is private
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -26,11 +31,12 @@ jobs:
         id: pick
         env:
           PRIVATE: ${{ github.event.repository.private }}
+          ALL_VERSIONS: ${{ inputs.all_versions }}
         run: |
           # Private repositories run one job on the latest stable Moodle to save Actions minutes.
-          # Public repositories test every Moodle version the plugin supports.
+          # Public repositories, and manual runs that ask for it, test every Moodle version the plugin supports.
           # The main branch (next major release) is experimental and never blocks a merge.
-          if [ "$PRIVATE" = "true" ]; then
+          if [ "$PRIVATE" = "true" ] && [ "$ALL_VERSIONS" != "true" ]; then
             include='[{"php": "8.4", "moodle-branch": "MOODLE_503_STABLE", "database": "pgsql"}]'
           else
             include='[

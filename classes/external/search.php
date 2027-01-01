@@ -79,6 +79,10 @@ final class search extends external_api {
         }
         $query = \core_text::substr($params['query'], 0, 500);
         $finder = new finder($viewer);
+        if (!$course && !$finder->has_course()) {
+            // An empty list would look like a fault to somebody who may inspect nothing.
+            throw new \required_capability_exception(context_system::instance(), viewer::INSPECT, 'nopermissions', '');
+        }
         $results = match ($params['kind']) {
             'person' => $finder->people($query, $course),
             'course' => $finder->courses($query),
